@@ -22,7 +22,7 @@
 
 ### 多感測器訊號物理
 
-以引弧延遲時間 td（介質電離至電流導通）與極間電壓／電流門檻，把每個脈衝分為四種狀態：
+以引弧延遲時間 td（介質電離至電流導通）與極間電壓／電流門檻，把每個脈衝分為四種狀態（Abhilash et al.；EP2951111A1）：
 
 - **開路（OS）**：Vg > VTOC 持續超過 td，Ig ≈ 0。間隙過大或伺服進給過慢。
 - **正常火花（NS）**：td > 0，VTN < Vg < VTOC 且電流穩定，有效熱侵蝕。
@@ -32,7 +32,7 @@
 
 聲發射（AE）互補價值與陷阱：
 
-- 單靠電流／電壓分不出「有效移除材料」與「重複加熱熔渣的二次放電」；低導電度陶瓷／複合材料摩擦短路時電流上升、振動聲學 RMS 卻驟降。
+- 單靠電流／電壓分不出「有效移除材料」與「重複加熱熔渣的二次放電」；低導電度陶瓷／複合材料（如 TiC+Al2O3，SPIE 1186709）摩擦短路時電流上升、振動聲學 RMS 卻驟降。
 - **斷絲前頻譜指標 Kf**（硬質合金 WC-TiC-Co）：潔淨介質以 10–20 kHz 高頻為主；排屑惡化逼近斷絲前，10–20 kHz 振幅驟降逾 5 倍、1–3 kHz 上升逾 2 倍，Kf = AE_10–20kHz / AE_1–3kHz 衰減達 12 倍。
 - 現場雜訊：AE 貼在夾治具／工作台易混入沖水湍流、導絲嘴摩擦、幫浦脈動與夾具阻尼變化，實驗室 r = 0.99 難以直接移植。
 - 高速攝影驗證（GFMS Cut P550）：電氣脈衝計數與光學放電誤差在 1.3% 內，斷絲前光學放電面積滑動均值攀升；單量電極線振動沒有可偵測的斷絲預警。
@@ -110,3 +110,16 @@ PINN 熱傳方程： ρ·cp·∂T/∂t = ∇·(k∇T) + q_Joule
 5. Abhilash, P. M., et al. Machine Learning Based Classification and Analysis of Wire-EDM Discharge Pulses (ResearchGate Pub. 370784902).
 6. Fraunhofer IPT. High-Speed Optical Wire-Break Validation on GFMS Cut P550.
 7. Industrial CNC Connectivity: FOCAS vs. MTConnect vs. OPC UA & EDM Monitoring (ThingConnect; Spall Guides).
+
+## 原文數字對照補遺（2026-12-27 逐項稽核）
+
+以下為對照 Gemini 原文後補齊的次要數字、日期與出處編號，確保原文數字不遺漏：
+
+- **品質保證數位孿生回顧**：2026 年 10 月系統回顧橫跨 2017–2026 年共 235 篇文獻（Anindya, 2026，EAA 架構，ResearchGate Pub. 404203977），結論為尚無已審查研究建立完全通過可靠性驗證的端到端全自動干預閉迴路。
+- **文獻日期**：Bano et al. 為 2026 年 11 月 JMMP 開放取用研究（10(11), 505）；Koukha et al. 為 2026 年 11 月；Lakkundi & Kulkarni 為 Applied Soft Computing Vol. 198, Article 115267 (2026)。
+- **AE 頻譜出處**：Grigoriev et al., Metals 2021，硬質合金 WC-TiC-Co，監測 1–3 kHz 與 10–20 kHz 兩組八度音程頻帶。
+- **脈衝分類出處**：Abhilash et al.；EP2951111A1。異常電弧＋短路占比 > 80% 與 Ra 惡化 70% 引 Abhilash et al.。
+- **陶瓷複合材料例**：TiC+Al2O3，SPIE 1186709。
+- **高速攝影驗證**：Fraunhofer 於 GFMS Cut P550，電氣脈衝計數與光學放電誤差 1.3% 以內。
+- **CNC 介面出處**：FANUC FOCAS 預設 TCP Port 8193（ThingConnect）；Mitsubishi MTConnect（Spall Guides）；Sodick／Makino／GFMS OPC UA（umati / OPC 40501）或 MTConnect（ThingConnect）。
+- **原文結構**：全文共 7 節、7 項參考文獻；時間尺度對照表與三大文獻盤點表為主要表格。
