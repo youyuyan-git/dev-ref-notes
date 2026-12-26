@@ -6,3 +6,4 @@
 | :--- | :--- | :--- | :--- | :--- |
 | `docs/example-api.md` | API / SDK | `example`, `init`, `error` | 某套件的初始化設定、常用參數與錯誤碼對照 | 2026-12-27 |
 | `docs/mms-wedm.md` | 製程 / WEDM | `WEDM`, `MMS-WEDM`, `multi-medium`, `water-mist`, `dry-WEDM`, `LS-WEDM`, `線切割`, `慢走絲` | 多介質分段線切割（切削液→超聲波水霧→大氣）物理機制、論文數據落差、參數限制與慢走絲導入風險 | 2026-12-27 |
+| `docs/wedm-hybrid-digital-twin.md` | 製程 / WEDM / AI | `WEDM`, `HDT`, `digital-twin`, `physics-informed`, `PINN`, `acoustic-emission`, `AE`, `domain-shift`, `數位孿生`, `斷絲預警` | 物理約束混合數位孿生、多感測器訊號與 AE Kf 指標、控制延遲邊界、封閉 CNC 與域偏移、四階段導入藍圖 | 2026-12-27 |
