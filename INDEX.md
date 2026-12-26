@@ -5,3 +5,4 @@
 | 檔案路徑 | 分類 | 關鍵字 | 內容摘要 | 更新日期 |
 | :--- | :--- | :--- | :--- | :--- |
 | `docs/example-api.md` | API / SDK | `example`, `init`, `error` | 某套件的初始化設定、常用參數與錯誤碼對照 | 2026-12-27 |
+| `docs/mms-wedm.md` | 製程 / WEDM | `WEDM`, `MMS-WEDM`, `multi-medium`, `water-mist`, `dry-WEDM`, `LS-WEDM`, `線切割`, `慢走絲` | 多介質分段線切割（切削液→超聲波水霧→大氣）物理機制、論文數據落差、參數限制與慢走絲導入風險 | 2026-12-27 |
