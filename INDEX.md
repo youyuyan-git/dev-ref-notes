@@ -8,3 +8,4 @@
 | `docs/mms-wedm.md` | 製程 / WEDM | `WEDM`, `MMS-WEDM`, `multi-medium`, `water-mist`, `dry-WEDM`, `LS-WEDM`, `線切割`, `慢走絲` | 多介質分段線切割（切削液→超聲波水霧→大氣）物理機制、論文數據落差、參數限制與慢走絲導入風險 | 2026-12-29 |
 | `docs/wedm-hybrid-digital-twin.md` | 製程 / WEDM / AI | `WEDM`, `HDT`, `digital-twin`, `physics-informed`, `PINN`, `acoustic-emission`, `AE`, `domain-shift`, `數位孿生`, `斷絲預警` | 物理約束混合數位孿生、多感測器訊號與 AE Kf 指標、控制延遲邊界、封閉 CNC 與域偏移、四階段導入藍圖 | 2026-12-29 |
 | `docs/yu-tinghao-quotes.md` | 財經 / 語錄 | `游庭皓`, `皓哥`, `金句`, `笑話`, `財經皓角`, `左側交易` | 游庭皓皓哥金句連發、投資紀律與人性語錄、皓哥笑話集，附粉絲筆記來源連結 | 2026-12-29 |
+| `docs/catia-wedm-autolisp-v1.md` | 製程 / WEDM / AutoLISP | `CATIA`, `WEDM`, `AutoLISP`, `iCAD 2008`, `wedm_v1.lsp`, `WSCAN`, `WZ0`, `WNUM`, `WCLR`, `SPLINE`, `ELLIPSE`, `DXFOUT`, `線切割` | CATIA 轉 2D 圖檔五種常見暗坑與 iCAD 2008 純 AutoLISP 體檢工具包 v1 原文，含 WSCAN/WZ0/WNUM/WCLR 完整程式碼與實測步驟 | 2026-12-29 |
