@@ -9,3 +9,5 @@
 | `docs/wedm-hybrid-digital-twin.md` | 製程 / WEDM / AI | `WEDM`, `HDT`, `digital-twin`, `physics-informed`, `PINN`, `acoustic-emission`, `AE`, `domain-shift`, `數位孿生`, `斷絲預警` | 物理約束混合數位孿生、多感測器訊號與 AE Kf 指標、控制延遲邊界、封閉 CNC 與域偏移、四階段導入藍圖 | 2026-12-29 |
 | `docs/yu-tinghao-quotes.md` | 財經 / 語錄 | `游庭皓`, `皓哥`, `金句`, `笑話`, `財經皓角`, `左側交易` | 游庭皓皓哥金句連發、投資紀律與人性語錄、皓哥笑話集，附粉絲筆記來源連結 | 2026-12-29 |
 | `docs/catia-wedm-autolisp-v1.md` | 製程 / WEDM / AutoLISP | `CATIA`, `WEDM`, `AutoLISP`, `iCAD 2008`, `wedm_v1.lsp`, `WSCAN`, `WZ0`, `WNUM`, `WCLR`, `SPLINE`, `ELLIPSE`, `DXFOUT`, `線切割` | CATIA 轉 2D 圖檔五種常見暗坑與 iCAD 2008 純 AutoLISP 體檢工具包 v1 原文，含 WSCAN/WZ0/WNUM/WCLR 完整程式碼與實測步驟 | 2026-12-29 |
+| `docs/largan-2km-map.md` | 地圖 / 南屯 | `大立光`, `Largan`, `精科路11號`, `方圓2公里`, `南屯`, `嶺東`, `精科園區`, `OpenStreetMap`, `地標` | 大立光電（精科路11號）方圓 2 公里詳細地圖原文，含 SVG 向量地圖、圖例、地標代號對照表與完整道路系統清單 | 2026-12-30 |
+| `docs/largan-2km-map.svg` | 地圖 / SVG | `大立光`, `Largan`, `SVG`, `向量地圖`, `方圓2公里`, `OpenStreetMap` | 大立光電方圓 2 公里真實向量地圖獨立 SVG 檔（自原文抽出並還原 HTML 跳脫，可直接開啟／嵌入） | 2026-12-30 |
