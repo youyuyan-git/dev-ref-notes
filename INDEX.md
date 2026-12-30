@@ -29,3 +29,9 @@
 | `docs/changhua-station-2km-map.svg` | 地圖 / SVG | `彰化火車站`, `Changhua Station`, `SVG`, `向量地圖`, `方圓2公里`, `OpenStreetMap` | 彰化火車站方圓 2 公里真實向量地圖獨立 SVG 檔（自原文抽出並還原 HTML 跳脫，可直接開啟／嵌入） | 2026-12-30 |
 | `docs/shalu-station-2km-map.md` | 地圖 / 沙鹿 | `沙鹿火車站`, `Shalu Station`, `中正街94號`, `方圓2公里`, `沙鹿`, `梧棲`, `沙鹿市場`, `OpenStreetMap`, `地標` | 沙鹿火車站（中正街94號）方圓 2 公里詳細地圖原文，含 SVG 向量地圖、圖例、地標代號對照表與完整道路系統清單 | 2026-12-30 |
 | `docs/shalu-station-2km-map.svg` | 地圖 / SVG | `沙鹿火車站`, `Shalu Station`, `SVG`, `向量地圖`, `方圓2公里`, `OpenStreetMap` | 沙鹿火車站方圓 2 公里真實向量地圖獨立 SVG 檔（自原文抽出並還原 HTML 跳脫，可直接開啟／嵌入） | 2026-12-30 |
+| `docs/kaohsiung-metro-rail-map.md` | 地圖 / 高雄軌道 | `高雄捷運`, `Kaohsiung Metro`, `環狀輕軌`, `高雄輕軌`, `大高雄`, `軌道運輸`, `黃線`, `OpenStreetMap`, `車站` | 高雄捷運、環狀輕軌暨大高雄軌道運輸詳細地圖原文（2026年版），含 SVG 向量地圖、各路線建設進度、已通車站清單與高鐵／臺鐵轉乘表 | 2026-12-30 |
+| `docs/kaohsiung-metro-rail-map.svg` | 地圖 / SVG | `高雄捷運`, `Kaohsiung Metro`, `環狀輕軌`, `SVG`, `向量地圖`, `軌道運輸`, `OpenStreetMap` | 大高雄軌道運輸真實向量地圖獨立 SVG 檔（自原文抽出並還原 HTML 跳脫，可直接開啟／嵌入） | 2026-12-30 |
+| `docs/taipei-metro-rail-map.md` | 地圖 / 北北桃軌道 | `臺北捷運`, `台北捷運`, `Taipei Metro`, `北北桃`, `新北捷運`, `桃園機場捷運`, `機場捷運`, `輕軌`, `三鶯線`, `萬大線`, `環狀線`, `OpenStreetMap`, `車站` | 臺北捷運暨北北桃軌道運輸詳細地圖原文（含新北、桃園機場捷運、輕軌），含 SVG 向量地圖、施工／規劃路網、已通車站清單與高鐵／臺鐵站列表 | 2026-12-30 |
+| `docs/taipei-metro-rail-map.svg` | 地圖 / SVG | `臺北捷運`, `台北捷運`, `Taipei Metro`, `北北桃`, `SVG`, `向量地圖`, `軌道運輸`, `OpenStreetMap` | 北北桃軌道運輸真實向量地圖獨立 SVG 檔（自原文抽出並還原 HTML 跳脫，可直接開啟／嵌入） | 2026-12-30 |
+| `docs/taichung-metro-rail-map.md` | 地圖 / 臺中軌道 | `臺中捷運`, `台中捷運`, `Taichung Metro`, `大臺中`, `軌道運輸`, `捷運綠線`, `藍線`, `OpenStreetMap`, `車站` | 臺中捷運暨大臺中軌道運輸詳細地圖原文（2026年進度版），含 SVG 向量地圖、各階段路網總覽、車站對照表與臺鐵／高鐵轉乘表 | 2026-12-30 |
+| `docs/taichung-metro-rail-map.svg` | 地圖 / SVG | `臺中捷運`, `台中捷運`, `Taichung Metro`, `SVG`, `向量地圖`, `軌道運輸`, `OpenStreetMap` | 大臺中軌道運輸真實向量地圖獨立 SVG 檔（自原文抽出並還原 HTML 跳脫，可直接開啟／嵌入） | 2026-12-30 |
